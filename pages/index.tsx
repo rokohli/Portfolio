@@ -77,7 +77,7 @@ const Hero = () => {
         <p className="subtitle">{displayText}</p>
         <p className="description">
           Passionate about building innovative solutions through software engineering, 
-          full-stack development, and hardware design. Currently pursuing Computer Engineering at UIUC.
+          full-stack development, AI inference, and hardware design. Currently pursuing Computer Engineering at UIUC.
         </p>
         <div className="cta-buttons">
           <a href="#contact" className="btn btn-primary">
@@ -99,7 +99,7 @@ const ExperienceSection = () => {
     {
       title: "Founder & Software Engineer",
       company: "Cruzi, Champaign, IL",
-      date: "Jun 2026 – Present",
+      date: "Mar 2026 – Present",
       description: [
         "Architected a Node.js/Express backend with Oracle Database, authenticated APIs, real-time communication, and transactional ride-state workflows",
         "Built a durable asynchronous job system using Oracle leases, retries, and dead-letter states for reliable background processing",
@@ -198,7 +198,7 @@ const ProjectsSection = () => {
   const projects = [
     {
       title: "Sift",
-      description: "Built a review-first platform that ingests and enriches public job postings, matches roles against verified resume data, and generates tailored application materials. Engineered idempotent workers with PostgreSQL advisory locks and CI/CD for API tests, web builds, branch protection, and least-privilege VM deployment. Combined deterministic eligibility filtering with BGE cross-encoder reranking, preserving hard constraints before semantic scoring.",
+      description: "Built an agentic job-application platform that ingests and enriches public job postings, matches roles against verified resume data, generates tailored application materials, and automates applications. Engineered idempotent workers with PostgreSQL advisory locks and CI/CD for API tests, web builds, branch protection, and least-privilege VM deployment. Combined deterministic eligibility filtering with BGE cross-encoder reranking, preserving hard constraints before semantic scoring.",
       techStack: ["Python", "FastAPI", "Next.js", "PostgreSQL", "Docker", "GitHub Actions", "BGE Cross-Encoder"],
       category: "Software"
     },
@@ -327,7 +327,7 @@ const ActivitiesSection = () => {
       date: "Aug 2024 – May 2026",
       description: [
         "Designed electrical subsystems for an electric vehicle, including battery management and power distribution",
-        "Assisted the embedded team in interfacing rearview camera systems with vehicle electronics and display modules",
+        "Worked with the embedded team by interfacing rearview camera systems with vehicle electronics and display modules",
         "Set up vehicle sensor infrastructure to support autonomous driving and improve real-time situational awareness"
       ],
       techStack: ["Embedded C", "PCB Design", "Embedded Systems", "Sensor Integration", "Autonomous Systems"]
@@ -352,7 +352,7 @@ const ActivitiesSection = () => {
         "Engineered an AI-powered trading engine to simulate and execute strategies with real-time market data feeds and automated order logic",
         "Developed and maintained a database in Azure SQL to store and query historical trade data, positions, and performance metrics across portfolios"
       ],
-      techStack: ["Python", "Azure SQL", "Docker", "CI/CD", "Git", "Team Collaboration", "Client Communication"]
+      techStack: ["Python", "C++", "Azure SQL", "Docker", "CI/CD", "Git", "Team Collaboration", "Client Communication"]
     }
   ];
 
@@ -514,7 +514,7 @@ const ContactSection = () => {
 const Footer = () => {
   return (
     <footer className="footer">
-      <p>&copy; 2025 Rohan Kohli. Built with Next.js for innovation and clean code.</p>
+      <p>&copy; 2026 Rohan Kohli</p>
     </footer>
   );
 };
