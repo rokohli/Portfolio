@@ -1,24 +1,10 @@
-import { Html, Head, Main, NextScript } from 'next/document';
+import { Html, Head, Main, NextScript } from "next/document";
+
+const themeScript = `(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}var dark=t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.classList.remove("t-light","t-dark");document.documentElement.classList.add(dark?"t-dark":"t-light")})();`;
 
 export default function Document() {
-  return (
-    <Html lang="en">
-      <Head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
-        <link 
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" 
-          rel="stylesheet" 
-        />
-      </Head>
-      <body data-theme="dark">
-        <Main />
-        <NextScript />
-      </body>
-    </Html>
-  );
+  return <Html lang="en" className="t-light">
+    <Head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></Head>
+    <body><Main /><NextScript /></body>
+  </Html>;
 }
